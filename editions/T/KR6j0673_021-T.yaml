@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴義疏注經卷第十之二, id: KR6j0673_T_010b-juan-start, juan_n: 010b, jhead: 首楞嚴義疏注經卷第十之二}
   - {type: 'cbeta:juan-end', offset: 8127, content: 首楞嚴義疏注經卷第十之二, id: KR6j0673_T_010b-juan-end, juan_n: 010b, jhead: 首楞嚴義疏注經卷第十之二}
-  - {type: 序, offset: 8127, content: 大佛頂首楞嚴義疏注經後跋, id: KR6j0673_T_010b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8127, content: 大佛頂首楞嚴義疏注經後跋, id: KR6j0673_T_010b-mulu-1, level: '1', mulu_type: 序}
 metadata:
   title: 首楞嚴義疏注經
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T39/T39n1799.xml
     old_id: T39n1799
-hash: sha256:ffb4d397c5b24769f4b97916760c055446e41fc45ca97e0f305a0818ffb57ac8
+hash: sha256:51a88b6da547fd757da17c24f7d522c67a11e5715ce4fd77ff76b7379ed4de3d
